@@ -1,0 +1,54 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+
+# --- OS files -------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- Build output (.NET) --------------------------------------
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# VS intermediate
+*.obj
+*.pdb
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+# Old-style local packages folder (if you ever have one)
+packages/
+
+# --- JetBrains Rider / ReSharper ------------------------------
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# --- Rider / VS caches ----------------------------------------
+.vs/
+*.cache
+*.ilk
+
+# --- Others you don't want in git -----------------------------
+*.log
+*.tmp
+*.temp
+
+# Auto-generated files (optional – keep if you actually edit them)
+*.designer.cs
+*.g.cs
+*.g.i.cs
+
+# Ignore test result output folders (if you ever generate them)
+TestResults/
